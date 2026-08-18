@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T19:12:13.459577Z",
+  "_captured_run_id": "r_4b60c6567e274eecb3b227e234ad6adb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Invalid data for g2 in line 1 11-13.",
+    "NOTE: Wrote grades (4 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

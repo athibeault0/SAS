@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sales_region_group",
+  "source_file": "Homework8.sas",
+  "source_blob_sha": "d23cbf450d3d6854d146c307949a71b4c051f348",
+  "source_commit": "3c8a4c802f23ccc776be42135e83d3de89742ced",
+  "notes": "Self-contained script (inline DATALINES, no LIBNAME/infile) -- the author's own corrected version of an instructor-provided buggy program, computing weekly sales averages and classifying rows into sales-Group and Store-region categories via nested IF/ELSE. No edits required; byte-identical to source."
+}

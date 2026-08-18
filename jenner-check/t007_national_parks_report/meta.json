@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_national_parks_report",
+  "source_file": "Homework10.2.sas",
+  "source_blob_sha": "079c5c2fa3069d0cc6c5c184c70db6746365d163",
+  "source_commit": "3c8a4c802f23ccc776be42135e83d3de89742ced",
+  "notes": "Column-input (@n) DATA step deriving a total-facilities variable, followed by PROC REPORT with COLUMN/DEFINE (group, format, width, center options), unmodified. Substitution: the original 'infile C:\\...\\natparks.dat' (a course-provided raw data file not shipped in the repo) is replaced with a 6-row inline DATALINES block built to the exact column positions the INPUT statement expects (real U.S. national park names). All DATA step and PROC REPORT logic is byte-identical to the original."
+}

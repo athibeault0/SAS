@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T19:12:13.488065Z",
+  "_captured_run_id": "r_ba6fbeb2a248407187af151be96524e4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sales (21 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 21 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA grades
+
+NOTE: Processing inline DATALINES (4 lines)
+NOTE: Invalid data for g2 in line 1 11-13.
+RULE:     ----+----1----+----2
+1         Smith 100 9O
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote grades (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=grades
+
+NOTE: PROC PRINT completed: 4 observations printed, 4 variables

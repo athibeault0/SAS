@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_grades_missing_value",
+  "source_file": "Homework7.sas",
+  "source_blob_sha": "eb9c4a3472e40f3dce3b77321c37806c01ee3679",
+  "source_commit": "3c8a4c802f23ccc776be42135e83d3de89742ced",
+  "notes": "Self-contained script (inline DATALINES, no LIBNAME/infile) reading student grades via column input, including one deliberately malformed numeric value ('9O' with a letter O). No edits required; byte-identical to source."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_freq_crosstab_summary",
+  "source_file": "Homework12.3.sas",
+  "source_blob_sha": "72e76bd250065324896973a11d6f790ebbe915fc",
+  "source_commit": "3c8a4c802f23ccc776be42135e83d3de89742ced",
+  "notes": "PROC FREQ with TABLE/LIST/OUT=/NOCUM/NOPRINT/SPARSE (crosstab captured to a dataset instead of printed) followed by PROC FORMAT and PROC PRINT with two FORMAT statements, unmodified. Substitution: the original 'set C:\\...\\back.sas7bdat' (a course-provided teaching dataset not shipped in the repo) is replaced with a 10-row inline DATALINES block matching the same two-column shape (sex code, marital-status code). All PROC logic is byte-identical to the original."
+}

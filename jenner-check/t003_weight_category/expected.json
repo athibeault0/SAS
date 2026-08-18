@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T19:12:13.473943Z",
+  "_captured_run_id": "r_e363358b183741b5a7bdc1e2e02db8dc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote STAT480.question02 (6 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

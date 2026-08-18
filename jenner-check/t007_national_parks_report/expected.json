@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T19:16:01.952886Z",
+  "_captured_run_id": "r_20b80f9939bb4d7184f0d64fc12a829c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote parks (6 rows, 6 columns).",
+    "NOTE: PROC REPORT output 6 observations with 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

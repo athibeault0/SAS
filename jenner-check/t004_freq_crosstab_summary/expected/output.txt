@@ -1,0 +1,16 @@
+                                Summary data set
+
+  Obs     sex     mar_st  COUNT   PERCENT
+    1    Male    Married      2   20.0000
+    2    Male    Partner      1   10.0000
+    3    Male  Separated      0    0.0000
+    4    Male   Divorced      1   10.0000
+    5    Male    Widowed      0    0.0000
+    6    Male      Never      1   10.0000
+    7  Female    Married      2   20.0000
+    8  Female    Partner      1   10.0000
+    9  Female  Separated      1   10.0000
+   10  Female   Divorced      0    0.0000
+   11  Female    Widowed      1   10.0000
+   12  Female      Never      0    0.0000
+
