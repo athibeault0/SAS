@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_weight_category",
+  "source_file": "Midterm2.sas",
+  "source_blob_sha": "5cc392b9403682e19c5c22c6ee70de984d9016dd",
+  "source_commit": "3c8a4c802f23ccc776be42135e83d3de89742ced",
+  "notes": "Column-input DATA step reading inline DATALINES (wrestling weigh-in data) with nested IF/ELSE categorization on a variable that includes a missing value. Only edit: LIBNAME path redirected from the author's Windows desktop path to ./output (bundled, relative)."
+}

@@ -1,0 +1,16 @@
+                                  Question #2
+
+ID Number  Last Name  Team Color  Starting Weight (lbs)  Ending Weight (lbs)  Category
+     1023  Shaw       R                             189                  165         3
+
+     1049  Serrano    Y                             145                  124         2
+
+     1219  Nance      R                             210                  192         4
+
+     1246  Sinha      Y                             194                  177         3
+
+     1078  McKnight   R                             127                  118         1
+
+     1221  Brown      Y                             220                    .         .
+
+

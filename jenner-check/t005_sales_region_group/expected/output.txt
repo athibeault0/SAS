@@ -1,0 +1,25 @@
+                                   Sales Data
+
+  Obs    Group      Date  Store  AvgSales  region
+    1  Average  10/12/07  110       617.6  South
+    2  Average  10/12/07  111       670.8  South
+    3  Average  10/12/07  112       614.8  North
+    4  Average  10/12/07  113       655.8  North
+    5  Average  10/12/07  114       628.6  North
+    6  Average  17/12/07  110       748.8  South
+    7  Average  17/12/07  111       708.6  South
+    8  High     17/12/07  112       792.6  North
+    9  Average  17/12/07  113       745.2  North
+   10  N/A      17/12/07  114           .  North
+   11  Low      24/12/07  110         377  South
+   12  Low      24/12/07  110         377  South
+   13  High     24/12/07  111       775.2  South
+   14  Low      24/12/07  112       598.8  North
+   15  High     24/12/07  113       878.8  North
+   16  High     24/12/07  114       750.2  North
+   17  Low      31/12/07  110         368  South
+   18  Low      31/12/07  111       562.6  South
+   19  Low      31/12/07  112       544.4  North
+   20  Average  31/12/07  113       639.8  North
+   21  High     31/12/07  114       763.4  North
+

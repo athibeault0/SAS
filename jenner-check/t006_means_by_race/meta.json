@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_means_by_race",
+  "source_file": "Homework11.sas",
+  "source_blob_sha": "54a82f4883dc4f6faf848f647f084740f8d1cba2",
+  "source_commit": "3c8a4c802f23ccc776be42135e83d3de89742ced",
+  "notes": "PROC FORMAT + PROC SORT + PROC MEANS (with CLASS/BY and OUTPUT OUT=) + PROC PRINT pipeline, unmodified. Substitution: the original 'set C:\\...\\backhem.sas7bdat' (a course-provided, already-de-identified teaching dataset not shipped in the repo) is replaced with a small inline DATALINES block (14 rows) matching the same two-column shape (race code, mcv value) so the summarization logic runs against equivalent synthetic data. All PROC steps are byte-identical to the original."
+}

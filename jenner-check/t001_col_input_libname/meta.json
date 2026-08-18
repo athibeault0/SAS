@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_col_input_libname",
+  "source_file": "Homework 2.1",
+  "source_blob_sha": "4d2b4bc269ba06b9b9fea7897e0305d55b27ca6a",
+  "source_commit": "3c8a4c802f23ccc776be42135e83d3de89742ced",
+  "notes": "Column-input DATA step reading inline CARDS into a LIBNAME dataset, then copied to a temp dataset and printed twice. Only edit: LIBNAME path redirected from the author's Windows desktop path to ./output (bundled, relative). CARDS data and PRINT logic unmodified."
+}

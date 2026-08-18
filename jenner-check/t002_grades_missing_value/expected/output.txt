@@ -1,0 +1,8 @@
+
+  Obs  student   g1  g2  avg
+-----  -------  ---  --  ---
+    1  Smith    100   .    .
+    2  Jones     84  86   85
+    3  Black     95  75   85
+    4  White     90   .    .
+
